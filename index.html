@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual de cultivo</title>
+<meta name="claude:search" content="Manual de cultivo indoor para 16 plantas de folhagem: filodendros, singônios, jiboias, alocasias, selaginella, aglaonema, clorofito e sansevierias. Quadro comparativo de luz, rega e umidade, receitas de substrato, métodos de propagação passo a passo, calendário do ano e fichas por planta, com filtros. Parece um guia de campo botânico.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Figtree:ital,wght@0,400..700;1,400..600&display=swap" rel="stylesheet">
+<style>
+:root{ /* layout: sticky jump nav, comparison chart first, then reference sections; cards in an auto-fill grid */
+--bg:#f2f6f0;--surface:#ffffff;--ink:#14251b;--muted:#53645a;--line:#d5ddd3;--soft:#e7eee5;
+--leaf:#2a6a4b;--accent:#cf3677;--sun:#e2a21a;--water:#2f80c4;--mist:#379b90;--on-leaf:#ffffff;
+--f-display:"Bricolage Grotesque","Avenir Next Condensed","Arial Narrow",system-ui,sans-serif;
+--f-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1612;--surface:#16211b;--ink:#e5eee7;--muted:#9bb0a2;--line:#27382d;--soft:#1b2a21;--leaf:#6fc79a;--accent:#f27aa9;--sun:#f0bb3f;--water:#6fb4ef;--mist:#5fc4b8;--on-leaf:#0e1612;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1612;--surface:#16211b;--ink:#e5eee7;--muted:#9bb0a2;--line:#27382d;--soft:#1b2a21;--leaf:#6fc79a;--accent:#f27aa9;--sun:#f0bb3f;--water:#6fb4ef;--mist:#5fc4b8;--on-leaf:#0e1612;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--f-body);-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.05}
+a{color:var(--leaf)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top" id="topo">
+<style>
+.top{padding:28px 16px 8px;max-width:1100px;margin:0 auto}
+.top h1{font-size:clamp(44px,13vw,92px);font-weight:800;font-stretch:78%;letter-spacing:-.02em;line-height:.92}
+.top h1 span{color:var(--accent)}
+.top .lede{max-width:60ch;margin:14px 0 0;color:var(--muted);font-size:17px}
+.jump{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:18px}
+.jump ul{list-style:none;margin:0 auto;padding:8px 16px;display:flex;gap:6px;overflow-x:auto;max-width:1100px;scrollbar-width:thin}
+.jump a{display:block;white-space:nowrap;text-decoration:none;color:var(--ink);padding:7px 12px;border-radius:999px;font-weight:600;font-size:14px;background:var(--soft)}
+.jump a:hover{background:var(--leaf);color:var(--on-leaf)}
+</style>
+<h1>Manual de<br>cultivo <span>·16</span></h1>
+<p class="lede">Substrato, propagação, rega, umidade e luz para as suas 16 plantas de interior. Dezembro é verão no hemisfério sul, a melhor época para propagar e adubar.</p>
+</header>
+<nav class="jump" aria-label="Seções">
+<ul>
+<li><a href="#regras">Regras</a></li>
+<li><a href="#geral">Quadro geral</a></li>
+<li><a href="#luz">Luz</a></li>
+<li><a href="#substrato">Substratos</a></li>
+<li><a href="#propagacao">Propagação</a></li>
+<li><a href="#ano">Ano</a></li>
+<li><a href="#fichas">Fichas</a></li>
+<li><a href="#problemas">Problemas</a></li>
+<li><a href="#pets">Pets</a></li>
+</ul>
+</nav>
+
+<main>
+
+<section id="regras" class="sec">
+<style>
+.sec{max-width:1100px;margin:0 auto;padding:36px 16px 8px;scroll-margin-top:56px}
+.sec>h2{font-size:clamp(28px,6vw,40px);font-weight:750;font-stretch:85%;letter-spacing:-.01em}
+.sec>.sub{margin:8px 0 18px;color:var(--muted);max-width:68ch}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px;margin-top:16px}
+.rules div{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--leaf);border-radius:10px;padding:12px 14px}
+.rules b{display:block;font-family:var(--f-display);font-size:18px;font-weight:700;margin-bottom:2px}
+.rules p{margin:0;color:var(--muted);font-size:15px}
+.rules div:nth-child(2){border-left-color:var(--water)}
+.rules div:nth-child(4),.rules div:nth-child(5){border-left-color:var(--sun)}
+.rules div:nth-child(6){border-left-color:var(--accent)}
+</style>
+<h2>Seis regras que valem para todas</h2>
+<div class="rules">
+<div><b>Regue pelo substrato</b><p>Enfie o dedo 2 a 3 cm. Seco, regue; úmido, espere. A exceção são as sansevierias, que só pedem água com o vaso todo seco.</p></div>
+<div><b>Água até escorrer</b><p>Molhe tudo e esvazie o prato em 15 minutos. Água parada embaixo apodrece a raiz.</p></div>
+<div><b>Vaso com furos</b><p>Só 2 a 3 cm maior que o torrão. Vaso grande demais guarda água e demora a secar.</p></div>
+<div><b>Luz clara, sem sol forte</b><p>Perto da janela, filtrada por cortina fina. Sol direto só o da manhã, e suave.</p></div>
+<div><b>Variegada quer mais luz</b><p>Parte branca ou rosa não faz fotossíntese. Pouca luz traz o verde de volta. Gire o vaso a cada semana.</p></div>
+<div><b>Quarentena de 2 semanas</b><p>Planta nova fica separada antes de entrar na coleção. Ácaros e tripes passam de uma folha para outra.</p></div>
+</div>
+</section>
+
+<section id="geral" class="sec">
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.filters button{font:600 14px var(--f-body);color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:7px 13px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--leaf);border-color:var(--leaf);color:var(--on-leaf)}
+.filters button span{opacity:.7;font-weight:500;margin-left:3px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--muted);margin:0 0 10px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table.grid{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;font-size:14px}
+.grid th{position:sticky;top:0;text-align:left;font:700 12px var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);padding:10px 12px;border-bottom:1px solid var(--line);background:var(--surface);white-space:nowrap}
+.grid td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:middle;white-space:nowrap}
+.grid tr:last-child td{border-bottom:0}
+.grid th:first-child,.grid td:first-child{position:sticky;left:0;background:var(--surface);z-index:1;box-shadow:1px 0 0 var(--line);white-space:normal;min-width:150px}
+.grid .nm{display:block;font-family:var(--f-display);font-weight:700;font-size:16px;color:var(--ink);text-decoration:none;line-height:1.15}
+.grid .nm:hover{color:var(--accent);text-decoration:underline}
+.grid .sci{display:block;font-size:12px;color:var(--muted);font-style:italic;white-space:normal}
+.pips{display:inline-flex;gap:3px;align-items:center;vertical-align:middle}
+.pip{width:11px;height:11px;border-radius:3px;background:var(--line)}
+.pip.luz.on{background:var(--sun)}
+.pip.drop{width:9px;height:9px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);margin:0 2px}
+.pip.drop.on{background:var(--water)}
+.hum{display:inline-flex;align-items:center;gap:7px}
+.hbar{position:relative;width:54px;height:8px;border-radius:4px;background:var(--line);flex:none}
+.hbar i{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--mist)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;border:1.5px solid currentColor;white-space:nowrap}
+.tag.f{color:var(--leaf)} .tag.m{color:var(--sun)} .tag.e{color:var(--accent)}
+.tag.t{color:var(--accent)} .tag.l{color:var(--sun)} .tag.s{color:var(--leaf)}
+.gdot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:var(--leaf)}
+</style>
+<h2>Quadro geral</h2>
+<p class="sub">As 16 plantas lado a lado. Toque no nome para ir à ficha completa.</p>
+<div class="filters" id="filtros-a" role="group" aria-label="Filtrar por grupo"></div>
+<div class="legend" aria-hidden="false">
+<span>Luz <span class="pips"><i class="pip luz on"></i><i class="pip luz on"></i><i class="pip luz"></i><i class="pip luz"></i></span> faixa ideal, de meia-sombra (1) a sol suave (4)</span>
+<span>Rega <span class="pips"><i class="pip drop on"></i><i class="pip drop"></i><i class="pip drop"></i></span> 1 deixa secar tudo, 2 deixa secar o topo, 3 mantém levemente úmido</span>
+</div>
+<div class="scroll"><table class="grid" id="tabela"></table></div>
+</section>
+
+<section id="luz" class="sec">
+<style>
+.zones{display:grid;gap:8px}
+.zone{display:grid;grid-template-columns:10px 1fr;gap:0 12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;position:relative;overflow:hidden}
+.zone::before{content:"";grid-row:1/3;border-radius:5px;background:var(--zc)}
+.zone h3{font-size:19px;font-weight:700;font-stretch:90%}
+.zone p{margin:2px 0 8px;color:var(--muted);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-block;text-decoration:none;font-size:13.5px;font-weight:600;color:var(--ink);background:var(--soft);border-radius:8px;padding:4px 10px}
+.chip:hover{background:var(--leaf);color:var(--on-leaf)}
+.zone.z4{--zc:var(--sun)} .zone.z3{--zc:#9cbf4e} .zone.z2{--zc:var(--leaf)} .zone.z1{--zc:#2f5a5a}
+</style>
+<h2>Onde colocar cada planta</h2>
+<p class="sub">Da janela para o fundo do cômodo. A distância conta mais que a direção: a 2 m do vidro a luz já é bem mais fraca.</p>
+<div class="zones" id="zonas"></div>
+</section>
+
+<section id="substrato" class="sec">
+<style>
+.mixes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.mix{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+.mix h3{font-size:21px;font-weight:700;font-stretch:88%}
+.mix .why{margin:3px 0 10px;color:var(--muted);font-size:14.5px}
+.bar{display:flex;height:34px;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.bar span{display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:700;min-width:0}
+.parts{list-style:none;margin:10px 0;padding:0;display:grid;gap:3px;font-size:14px}
+.parts li{display:flex;align-items:center;gap:8px}
+.parts i{width:12px;height:12px;border-radius:3px;flex:none;border:1px solid rgba(0,0,0,.18)}
+.parts b{margin-left:auto;font-variant-numeric:tabular-nums}
+.mix .for{font-size:13px;color:var(--muted);margin:0 0 6px}
+.note{background:var(--soft);border-radius:10px;padding:12px 14px;margin-top:14px;font-size:14.5px;color:var(--ink)}
+</style>
+<h2>Substratos</h2>
+<p class="sub">Cinco misturas cobrem todas as 16. Proporções em volume. Perlita pode ser trocada por pedrisco ou argila expandida fina, e a casca de pinus por casca de eucalipto ou lascas de coco.</p>
+<div class="mixes" id="mixes"></div>
+<p class="note"><b>Vaso e drenagem.</b> Furos no fundo são obrigatórios, camada de pedra no fundo não substitui furo. Plástico segura mais água (bom para Selaginella e Alocasias); barro seca mais rápido (bom para sansevierias). Cachepô sem furo só serve para esconder o vaso: tire o vaso na hora de regar.</p>
+</section>
+
+<section id="propagacao" class="sec">
+<style>
+.methods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.method{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.method h3{font-size:21px;font-weight:700;font-stretch:88%}
+.method .meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12.5px;font-weight:600}
+.method .meta span{background:var(--soft);padding:2px 9px;border-radius:999px}
+.method ol{margin:0;padding-left:20px;font-size:14.5px;display:grid;gap:5px}
+.method .care{margin:0;border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:14px;color:var(--muted)}
+.method .for{font-size:13px;color:var(--muted);margin:0}
+</style>
+<h2>Como propagar</h2>
+<p class="sub">Seis métodos. Cada planta usa um deles; a ficha indica qual.</p>
+<div class="methods" id="metodos"></div>
+</section>
+
+<section id="ano" class="sec">
+<style>
+.months{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-bottom:12px}
+@media (min-width:700px){.months{grid-template-columns:repeat(12,minmax(0,1fr))}}
+.month{text-align:center;padding:8px 0 6px;border-radius:8px;font-size:13px;font-weight:700;background:var(--pc);color:#10211a;position:relative;min-width:0}
+.month small{display:block;font-weight:600;font-size:10px;opacity:.8;overflow-wrap:anywhere}
+.month.now{outline:3px solid var(--ink);outline-offset:1px}
+.ph-cresc{--pc:#9fd18a}.ph-trans{--pc:#e8cf7a}.ph-repouso{--pc:#a9c4de}.ph-retomada{--pc:#c7e3a5}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px}
+.phase{background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--pc);border-radius:12px;padding:12px 14px}
+.phase h3{font-size:20px;font-weight:700;font-stretch:88%}
+.phase .when{font-size:13px;color:var(--muted);margin:0 0 6px}
+.phase ul{margin:0;padding-left:18px;font-size:14.5px;display:grid;gap:4px}
+</style>
+<h2>Ao longo do ano</h2>
+<p class="sub">Calendário do hemisfério sul. O mês atual aparece contornado.</p>
+<div class="months" id="meses"></div>
+<div class="phases" id="fases"></div>
+</section>
+
+<section id="fichas" class="sec">
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;scroll-margin-top:64px;display:flex;flex-direction:column;gap:12px}
+.card:target{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
+.card header h3{font-size:28px;font-weight:780;font-stretch:80%;letter-spacing:-.01em}
+.card header .sci{font-style:italic;color:var(--muted);font-size:14px;margin:2px 0 8px}
+.card .tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.meters{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px 14px;background:var(--soft);border-radius:10px;padding:10px 12px;font-size:13px}
+.meters b{display:block;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:3px}
+.blocks{display:grid;gap:10px}
+.blocks h4{margin:0 0 1px;font:700 12px var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--leaf)}
+.blocks p{margin:0;font-size:14.5px}
+.mixlink{display:inline-block;font-size:12.5px;font-weight:700;background:var(--soft);padding:1px 8px;border-radius:6px;margin-right:6px;text-decoration:none;color:var(--ink)}
+.extra{border-left:4px solid var(--accent);padding:2px 0 2px 10px;font-size:14.5px}
+.pend{font-size:13px;color:var(--accent);font-weight:600;margin:0}
+</style>
+<h2>Fichas das plantas</h2>
+<p class="sub">Substrato, propagação, rega e luz de cada uma, na ordem da sua lista.</p>
+<div class="filters" id="filtros-b" role="group" aria-label="Filtrar por grupo"></div>
+<div class="cards" id="fichas-list"></div>
+</section>
+
+<section id="problemas" class="sec">
+<style>
+.probs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:10px}
+.prob{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.prob b{display:block;font-family:var(--f-display);font-size:17px;font-weight:700;line-height:1.2}
+.prob .c{margin:3px 0 0;font-size:13.5px;color:var(--accent);font-weight:600}
+.prob .a{margin:4px 0 0;font-size:14.5px;color:var(--muted)}
+</style>
+<h2>Problemas comuns</h2>
+<p class="sub">Sintoma, causa mais provável e o que fazer primeiro.</p>
+<div class="probs" id="probs"></div>
+</section>
+
+<section id="pets" class="sec">
+<style>
+.petcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}
+.petcol{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.petcol h3{font-size:19px;font-weight:700;font-stretch:90%;display:flex;gap:8px;align-items:center}
+.petcol p{margin:4px 0 8px;font-size:14px;color:var(--muted)}
+</style>
+<h2>Pets e crianças</h2>
+<p class="sub">Se um bicho mastigar uma planta, leve uma foto dela ao veterinário. Seiva de aroides irrita pele e olhos, então lave as mãos depois de podar.</p>
+<div class="petcols" id="petcols"></div>
+</section>
+
+</main>
+
+<footer class="sec" id="notas">
+<style>
+#notas{padding-bottom:56px}
+#notas h2{font-size:24px;font-weight:750;font-stretch:85%}
+#notas ul{padding-left:20px;margin:10px 0;display:grid;gap:6px;font-size:14.5px;color:var(--muted);max-width:75ch}
+#notas .src{font-size:13.5px}
+</style>
+<h2>Notas e fontes</h2>
+<ul>
+<li>Coroa dinamarquesa, Segunda Alocasia e Aglaonema Cores estão com identificação pendente. As fichas usam o cuidado típico do gênero e valem ser revistas quando você confirmar a variedade.</li>
+<li>Intervalos de rega e umidade são referências para ambiente interno entre 20 e 28 °C. Ajuste pelo tamanho do vaso, pela janela e pelo clima da sua casa.</li>
+<li>A sansevieria hoje é classificada no gênero Dracaena. Os nomes antigos continuam em uso nas lojas.</li>
+</ul>
+<ul class="src">
+<li><a href="https://www.epicgardening.com/white-wizard-philodendron/">Epic Gardening: White Wizard</a></li>
+<li><a href="https://www.rhs.org.uk/plants/372019/alocasia-silver-dragon-%28v%29/details">RHS: Alocasia Silver Dragon</a></li>
+<li><a href="https://ask.ifas.ufl.edu/publication/EP244">UF/IFAS: Syngonium</a></li>
+<li><a href="https://hgic.clemson.edu/factsheet/arrowhead-vine/">Clemson HGIC: Syngonium</a></li>
+<li><a href="https://plants.ces.ncsu.edu/plants/selaginella-uncinata">NC State: Selaginella uncinata</a></li>
+<li><a href="https://terrariumtribe.com/?p=5032">Terrarium Tribe: Selaginella uncinata</a></li>
+<li><a href="https://labra.com.br/como-cuidar-de-pacova-em-vaso/">Labra: pacová em vaso</a></li>
+</ul>
+</footer>
+
+<script>
+var GR={
+  todas:"Todas",
+  trepadeira:"Trepadeiras e pendentes",
+  touceira:"Touceiras",
+  umida:"Alocasias e Selaginella",
+  rustica:"Rústicas"
+};
+var ZONAS={
+  4:["Colada na janela","Aguenta sol suave da manhã e do fim da tarde."],
+  3:["Perto da janela, até cerca de 1,5 m","Luz clara e indireta. É o lugar da maior parte da coleção."],
+  2:["Meio do cômodo","Luz média. Cresce mais devagar, mas não sofre."],
+  1:["Fundo do cômodo, com muita umidade","Meia-sombra. Banheiro com janela ou terrário aberto funcionam bem."]
+};
+var COMP={
+  "Substrato para plantas":["#7a5a3a","#fff"],"Terra vegetal":["#7a5a3a","#fff"],
+  "Casca de pinus":["#b7793a","#fff"],"Perlita":["#cfd8dc","#1b2a30"],"Perlita ou pedrisco":["#cfd8dc","#1b2a30"],
+  "Carvão vegetal":["#2b2f33","#fff"],"Húmus de minhoca":["#4a3426","#fff"],"Fibra de coco":["#c9b37e","#2a2412"],
+  "Esfagno":["#86b86f","#10240f"],"Areia grossa":["#e3d5ae","#33290f"],"Substrato para cactos e suculentas":["#a85c3f","#fff"]
+};
+var MIXES={
+  A:{n:"A. Aroide leve",why:"Solta e aerada, mas segura um pouco de água. Serve para trepadeiras vigorosas.",p:[["Substrato para plantas",40],["Casca de pinus",25],["Perlita",20],["Carvão vegetal",10],["Húmus de minhoca",5]]},
+  B:{n:"B. Aroide rico",why:"Mais matéria orgânica, para plantas de touceira que gostam de raiz encorpada.",p:[["Terra vegetal",35],["Húmus de minhoca",15],["Fibra de coco",20],["Casca de pinus",20],["Perlita",10]]},
+  C:{n:"C. Chunky",why:"Muita casca e perlita, pouca terra. Para variegadas delicadas e jóias, que apodrecem fácil.",p:[["Substrato para plantas",25],["Casca de pinus",30],["Perlita",25],["Carvão vegetal",10],["Fibra de coco",10]]},
+  D:{n:"D. Úmido e ácido",why:"Retém água sem encharcar. Raiz superficial, então use vaso largo e baixo.",p:[["Fibra de coco",50],["Esfagno",20],["Húmus de minhoca",20],["Perlita",10]]},
+  E:{n:"E. Mineral",why:"Drena em segundos. Para plantas que preferem secar de verdade entre regas.",p:[["Substrato para cactos e suculentas",40],["Areia grossa",30],["Perlita ou pedrisco",30]]}
+};
+
+var P=[
+{id:"pacova",nome:"Pacová",cient:"Philodendron martianum",g:"touceira",luz:[2,3],zona:2,rega:2,um:[50,70],nivel:"f",pet:"t",mix:"B",
+ sub:"Terra rica em matéria orgânica com casca para aerar. Prefere vaso fundo e largo. Troque a cada 2 ou 3 anos.",
+ prop:"Divisão de touceira: separe os brotos laterais que já tenham raízes e plante em vaso próprio. Estaca de caule é possível, porém mais lenta. Semente só depois da floração.",
+ rega_t:"Regue quando os 2 a 3 cm do topo secarem, em geral 1 vez por semana no verão e a cada 10 a 14 dias no inverno. Os pecíolos inchados guardam água, então perdoa um esquecimento, mas não o encharcamento.",
+ luz_t:"Claro, sem sol direto nas folhas. Aceita meia-luz, mas cresce mais devagar.",
+ extra:"Chega a 60 a 100 cm, então reserve espaço. Limpe as folhas com pano úmido e evite produtos de brilho. Tóxica para pets."},
+{id:"pinkprincess",nome:"Pink Princess",cient:"Philodendron erubescens",g:"trepadeira",luz:[3,4],zona:3,rega:2,um:[50,70],nivel:"m",pet:"t",mix:"C",
+ sub:"Mistura aerada: raiz de aroide trepador apodrece em terra compacta. Vaso só um número acima das raízes. Tutor de musgo ou bambu estimula folhas maiores.",
+ prop:"Estaca de nó com 1 a 2 nós e uma folha, em água ou esfagno com perlita, em lugar quente e claro. Raiz em 3 a 6 semanas. Corte em ramo que tenha verde e rosa juntos; ramo todo rosa não faz clorofila e não enraíza.",
+ rega_t:"Deixe 3 a 4 cm do topo secarem. No verão costuma ser a cada 5 a 7 dias. Rega profunda e espaçada. Umidade a partir de 50%; ar-condicionado seca a ponta das folhas.",
+ luz_t:"Muito clara e indireta, perto da janela. Sol suave da manhã é bem-vindo, sol forte queima o rosa. Pouca luz gera folhas só verdes.",
+ extra:"Variegação instável: se aparecer ramo todo verde, corte acima de um nó que ainda tenha rosa. Fique de olho em tripes e ácaros. Tóxica para pets."},
+{id:"whitewizard",nome:"White Wizard",cient:"Philodendron erubescens 'White Wizard'",g:"trepadeira",luz:[3,3],zona:3,rega:2,um:[50,70],nivel:"m",pet:"t",mix:"C",
+ sub:"Mesma mistura chunky da Pink Princess. Cresce devagar, então o vaso pequeno dura bastante.",
+ prop:"Estaca de nó com uma folha, em água ou esfagno. Raiz em poucas semanas. Escolha ramo com folhas brancas e verdes.",
+ rega_t:"Deixe 2 a 4 cm do topo secarem, cerca de 1 vez por semana no verão. A folha branca tem menos clorofila e a planta usa menos água, então encharca fácil.",
+ luz_t:"Clara e indireta, com cortina fina se pegar sol. O branco queima com sol direto, e a luz fraca apaga a variegação.",
+ extra:"Trepadeira: precisa de tutor. Se as pontas ficarem marrons, teste água filtrada ou deixada em repouso por 24 h. Tóxica para pets."},
+{id:"pinksplash",nome:"Pink Splash",cient:"Syngonium podophyllum 'Pink Splash'",g:"trepadeira",luz:[3,3],zona:3,rega:2,um:[50,70],nivel:"f",pet:"t",mix:"A",
+ sub:"Mistura leve, que não compacta. Aceita vaso mais apertado.",
+ prop:"Estaca de nó com 1 a 2 nós (e raiz aérea, se houver) em água ou substrato úmido. Raiz em 2 a 4 semanas. Plante 3 a 5 estacas juntas para um vaso cheio.",
+ rega_t:"Quando 2 a 3 cm do topo secarem, de 5 a 7 dias no verão. Folha murcha e mole costuma ser sede; amarela e mole, excesso de água.",
+ luz_t:"Clara e indireta. Quanto mais luz, mais manchas rosa; no escuro vira verde. Sol direto queima.",
+ extra:"Jovem é arbustiva e depois vira trepadeira. Pode podar as pontas para ramificar ou dar um tutor. Seiva irritante, tóxica para pets."},
+{id:"albo",nome:"Albo Variegatum",cient:"Syngonium podophyllum 'Albo Variegatum'",g:"trepadeira",luz:[3,3],zona:3,rega:2,um:[50,70],nivel:"m",pet:"t",mix:"C",
+ sub:"Mistura chunky: com tanta área branca a raiz trabalha menos e o substrato demora a secar.",
+ prop:"Estaca de nó em água ou esfagno. Pegue um trecho com verde e branco juntos; pedaço todo branco enraíza mal.",
+ rega_t:"Deixe cerca de 3 cm do topo secarem antes de regar. As áreas brancas fazem pouca fotossíntese, e a planta apodrece mais fácil que o singônio verde.",
+ luz_t:"Muito clara e indireta. O branco queima rápido com sol direto e a luz fraca traz o verde de volta.",
+ extra:"A variegação pode reverter: corte ramos só verdes acima de um nó ainda variegado. Cresce mais devagar que o singônio comum. Tóxica para pets."},
+{id:"milk",nome:"Milk Confetti",cient:"Syngonium podophyllum 'Milk Confetti'",g:"trepadeira",luz:[3,3],zona:3,rega:2,um:[50,70],nivel:"f",pet:"t",mix:"A",
+ sub:"Mistura leve. Bom desenvolvimento em vaso com bastante furo.",
+ prop:"Estaca de 1 a 2 nós em água ou substrato úmido, 2 a 4 semanas. Cada estaca sai com um desenho diferente. Pegue pontas com bastante creme e rosa.",
+ rega_t:"Quando o topo (2 a 3 cm) secar. Água em temperatura ambiente e umidade média do ar.",
+ luz_t:"Clara e indireta. As áreas pálidas fotossintetizam menos, então pede mais luz que o singônio verde. Sol direto queima.",
+ extra:"Variegação instável: pode podar ramos muito verdes para manter o creme rosado. Tóxica para pets."},
+{id:"singonio",nome:"Singônio verde",cient:"Syngonium, não identificado",g:"trepadeira",luz:[2,3],zona:2,rega:2,um:[40,60],nivel:"f",pet:"t",mix:"A",pend:"Cultivar não identificado. Cuidados do Syngonium podophyllum.",
+ sub:"Mistura leve. Vigoroso, aceita vaso um pouco justo.",
+ prop:"Estaca com nó em água (2 a 3 semanas) ou direto no substrato úmido. A mais fácil do grupo, boa para treinar e para dar de presente.",
+ rega_t:"Topo seco (2 a 3 cm). Aceita ficar um pouco seco entre regas.",
+ luz_t:"Luz média a clara, sem sol direto. Tolera cantos mais escuros que as variegadas, mas estica.",
+ extra:"Cresce rápido e aceita poda, então rende muitas estacas. Tóxica para pets."},
+{id:"silverdragon",nome:"Silver Dragon",cient:"Alocasia baginda 'Silver Dragon'",g:"umida",luz:[3,3],zona:3,rega:3,um:[60,80],nivel:"e",pet:"t",mix:"C",
+ sub:"Mistura leve e aerada que ainda segura um pouco de umidade. Vaso pequeno com furos, porque o rizoma é raso. Terra pesada apodrece.",
+ prop:"Divisão do rizoma ou dos filhotes laterais que já tenham raiz, de dezembro a março. Plante em vasinho e cubra com cúpula ou saco por 2 a 3 semanas.",
+ rega_t:"Mantenha levemente úmida, nunca encharcada: regue quando 1 a 2 cm do topo secarem. Acima de 60% de umidade evita ácaros e pontas secas; umidificador funciona melhor que borrifar. Abaixo de 15 °C pode entrar em dormência: reduza a água ao mínimo.",
+ luz_t:"Clara e indireta. O prateado fica mais intenso com mais luz. Evite sol direto forte.",
+ extra:"Compacta, cerca de 30 cm. Folha velha amarelando de vez em quando é normal. Ácaros são a praga clássica. Tóxica para pets."},
+{id:"alocasia2",nome:"Segunda Alocasia",cient:"Possivelmente Alocasia macrorrhizos",g:"umida",luz:[3,4],zona:3,rega:3,um:[50,70],nivel:"m",pet:"t",mix:"B",pend:"Identificação a confirmar. Cuidados válidos para alocasias grandes em geral.",
+ sub:"Mistura rica e drenante, com mais matéria orgânica. Vaso grande e pesado, porque o porte vira alto.",
+ prop:"Separe os filhotes laterais com raiz ou divida a touceira. Dá também para enraizar pedaços de caule com um nó em substrato úmido e quente. Faça no verão.",
+ rega_t:"No verão regue quando 2 a 3 cm do topo secarem, sem deixar a planta murchar. No inverno espace; perder folhas faz parte. Gosta de umidade entre 50 e 70%.",
+ luz_t:"Clara e indireta, aceita sol suave da manhã. Pouca luz alonga os talos e a planta tomba.",
+ extra:"Pode passar de 1 m dentro de casa. Seiva irritante, tóxica para pets."},
+{id:"marble",nome:"Jiboia Marble Queen",cient:"Epipremnum aureum 'Marble Queen'",g:"trepadeira",luz:[3,3],zona:3,rega:2,um:[40,60],nivel:"f",pet:"t",mix:"A",
+ sub:"Mistura leve. Aceita vaso pequeno e cachepô suspenso.",
+ prop:"Estaca com 1 a 2 nós, o ponto de onde sai a raiz aérea. Em água, trocada a cada 3 ou 4 dias, ou direto no substrato. Raiz em 2 a 4 semanas.",
+ rega_t:"Deixe 3 a 4 cm do topo secarem, em geral a cada 7 dias no verão. Aceita atraso, não aceita encharcar.",
+ luz_t:"Clara e indireta. A variegação creme pede mais luz que a jiboia verde; luz fraca esverdeia as folhas.",
+ extra:"Pendente, ou com tutor para folhas maiores. Poda estimula ramificação. Tóxica para pets."},
+{id:"jiboiabranca",nome:"Jiboia branca",cient:"Epipremnum aureum",g:"trepadeira",luz:[3,3],zona:3,rega:2,um:[40,60],nivel:"f",pet:"t",mix:"A",pend:"Cultivar a confirmar. Quanto mais branca a folha, mais luz ela pede.",
+ sub:"Mesma mistura leve da Marble Queen.",
+ prop:"Igual à Marble Queen: estaca com nó em água ou substrato. Quanto mais branca a estaca, mais lenta a raiz.",
+ rega_t:"Topo seco (3 a 4 cm). Folhas quase brancas têm menos clorofila e usam menos água, então espace mais.",
+ luz_t:"Clara e indireta, um pouco mais que a Marble Queen. Sem sol direto, que queima o branco.",
+ extra:"Cresce mais devagar que a jiboia verde. Tóxica para pets."},
+{id:"selaginella",nome:"Selaginella",cient:"Selaginella uncinata",g:"umida",luz:[1,2],zona:1,rega:3,um:[70,90],nivel:"e",pet:"s",mix:"D",
+ sub:"Fibra de coco, esfagno e húmus: retém água e é ácido. Raiz superficial, então vaso largo e baixo, com furos.",
+ prop:"Divisão da touceira (cada pedaço com raiz) ou estacas de ponta de 5 a 8 cm deitadas sobre substrato úmido e pressionadas de leve. Enraízam nos nós. Cubra com cúpula ou plástico por 2 a 3 semanas.",
+ rega_t:"O substrato nunca pode secar nem encharcar. Regue por baixo, com 1 a 2 cm de água no prato por 15 minutos, ou borrife a terra com frequência. Umidade acima de 70%: terrário aberto, cúpula de vidro ou banheiro claro. Evite água muito gelada.",
+ luz_t:"Meia-sombra ou luz média filtrada. O brilho azulado aparece com luz filtrada; sol direto queima.",
+ extra:"Longe de ar-condicionado, ventilador e janela com sol. Ponta marrom indica ar seco. Considerada segura para pets."},
+{id:"aglaonema",nome:"Aglaonema Cores",cient:"Aglaonema, cultivar a confirmar",g:"touceira",luz:[2,3],zona:3,rega:2,um:[50,70],nivel:"f",pet:"t",mix:"B",pend:"Cultivar a confirmar. Cuidados do gênero.",
+ sub:"Mistura rica e drenante. Raiz comportada, não precisa de vaso grande.",
+ prop:"Divisão de touceira (filhotes com raiz na base) é o jeito mais seguro. Também dá para cortar o topo ou pedaços de caule com nós e enraizar em água ou substrato úmido, em lugar quente.",
+ rega_t:"Quando 3 a 4 cm do topo secarem; nunca deixe água no prato. Detesta frio abaixo de uns 15 °C e corrente de ar: no inverno regue menos.",
+ luz_t:"Luz média a clara indireta. Cultivares vermelhas e rosadas precisam de mais luz e calor para manter a cor. Sol direto queima.",
+ extra:"Cresce devagar. Adubo leve só na estação quente. Folhas e seiva tóxicas para pets."},
+{id:"clorofito",nome:"Clorofito",cient:"Chlorophytum comosum",g:"touceira",luz:[2,4],zona:3,rega:2,um:[40,60],nivel:"f",pet:"s",mix:"B",
+ sub:"As raízes grossas guardam água e aceitam vaso um pouco justo. Troque quando elas forçarem o vaso.",
+ prop:"Os filhotes das hastes longas enraízam sozinhos. Apoie o filhote em um vasinho com substrato úmido, ainda preso à planta-mãe, e corte a haste quando firmar (2 a 3 semanas). Ou divida a touceira.",
+ rega_t:"Quando 2 a 3 cm do topo secarem. Ponta marrom costuma vir de cloro, flúor e sais da água ou de ar seco: use água filtrada ou deixada em repouso por 24 h.",
+ luz_t:"Clara e indireta, aceita sol suave da manhã. A folha listrada queima com sol forte; em pouca luz faz menos filhotes.",
+ extra:"Considerada segura para pets, mas gatos costumam mastigar as folhas e podem passar mal."},
+{id:"coroa",nome:"Coroa dinamarquesa",cient:"Sansevieria, identificação pendente",g:"rustica",luz:[2,4],zona:4,rega:1,um:[30,60],nivel:"f",pet:"l",mix:"E",pend:"Identificação pendente. Cuidados de sansevieria em geral.",
+ sub:"Mistura mineral e muito drenante. Vaso de barro ajuda a secar. Rizoma raso, então prefira vaso largo e baixo.",
+ prop:"Divisão do rizoma: corte um pedaço com ao menos uma folha e raiz, deixe cicatrizar um dia e replante. Estaca de folha (6 a 8 cm, raiz em 4 a 8 semanas) funciona em verde liso, mas variegada perde a listra.",
+ rega_t:"Só com o vaso todo seco: a cada 2 a 3 semanas no verão e 1 vez por mês ou menos no inverno. Na dúvida, não regue. Aceita ar seco.",
+ luz_t:"Claro, com algumas horas de sol suave. Tolera luz baixa, mas cresce pouco.",
+ extra:"Quando confirmar a variedade, veja se as listras são variegação: nesse caso, multiplique só por divisão. Leve toxicidade para pets."},
+{id:"espada",nome:"Espada-de-São-Jorge",cient:"Sansevieria variada (Dracaena trifasciata)",g:"rustica",luz:[2,4],zona:4,rega:1,um:[30,60],nivel:"f",pet:"l",mix:"E",
+ sub:"Mistura mineral e muito drenante. Vaso de barro, largo e baixo.",
+ prop:"Divisão do rizoma, no verão. Variedades de borda amarela perdem a cor se vierem de pedaço de folha, então multiplique por divisão. Estaca de folha só em verde liso.",
+ rega_t:"Só com o vaso todo seco: a cada 2 a 3 semanas no verão, 1 vez por mês ou menos no inverno. Regar o centro da roseta com frequência apodrece.",
+ luz_t:"Claro, com sol suave. Aceita quase tudo, menos sol quente atrás de vidro, que queima as folhas.",
+ extra:"Aceita esquecimento, não aceita encharcamento. Leve toxicidade para pets."}
+];
+
+var METODOS=[
+{t:"Estaca de nó",s:"Trepadeiras e pendentes",ids:["pinkprincess","whitewizard","pinksplash","albo","milk","singonio","marble","jiboiabranca"],q:"Setembro a março",tm:"2 a 6 semanas",
+ pass:["Passe álcool na tesoura.","Corte cerca de 1 cm abaixo de um nó, o ponto de onde saem a folha e a raiz aérea. Deixe 1 ou 2 folhas.","Em água: só o nó submerso, em lugar claro e quente, trocando a água a cada 3 ou 4 dias. Em substrato: esfagno com perlita úmidos, com saco plástico furado por cima.","Passe para o vaso quando a raiz tiver 3 a 5 cm e mantenha úmido por duas semanas."],
+ cu:"Pink Princess e Albo: corte em ramo que tenha cor e verde juntos. Pedaço sem clorofila não enraíza."},
+{t:"Divisão de touceira",s:"Plantas que fazem brotos na base",ids:["pacova","aglaonema","clorofito","alocasia2"],q:"Setembro a março",tm:"Pega em 2 a 4 semanas",
+ pass:["Regue na véspera para o torrão sair inteiro.","Tire a planta do vaso e sacuda a terra para ver as raízes.","Separe com as mãos ou com faca limpa os tufos que tenham raízes próprias.","Replante cada um na mesma profundidade, regue e deixe duas semanas em meia-luz."],
+ cu:"Não adube por um mês. Raiz machucada queima com adubo."},
+{t:"Rizoma e filhotes de Alocasia",s:"Alocasias",ids:["silverdragon","alocasia2"],q:"Dezembro a março",tm:"3 a 6 semanas para brotar",
+ pass:["Tire a planta do vaso e limpe a terra do rizoma.","Procure filhotes ou segmentos de rizoma com raiz e um ponto de crescimento.","Separe com faca limpa e deixe o corte secar por algumas horas.","Plante em vasinho com mistura aerada e cubra com cúpula ou saco por 2 a 3 semanas."],
+ cu:"Mantenha quente, acima de 20 °C. Rizoma frio e molhado apodrece."},
+{t:"Filhotes do clorofito",s:"Estolões",ids:["clorofito"],q:"Todo o período quente",tm:"2 a 3 semanas",
+ pass:["Escolha um filhote que já tenha raízes curtas ou botões de raiz.","Apoie-o em um vasinho com substrato úmido, ainda preso à haste da planta-mãe.","Quando firmar, corte a haste.","Ou corte o filhote e deixe em água até a raiz chegar a 3 cm."],
+ cu:"Filhote com ponta marrom indica água com cloro ou flúor."},
+{t:"Selaginella: divisão e estacas deitadas",s:"Selaginella",ids:["selaginella"],q:"Setembro a março",tm:"3 a 4 semanas",
+ pass:["Divisão: separe pedaços da touceira que tenham raiz e plante em vasos baixos.","Estacas: corte pontas de 5 a 8 cm.","Deite as pontas sobre substrato úmido e pressione de leve, sem enterrar.","Cubra com cúpula ou plástico e deixe em luz filtrada. Elas enraízam nos nós."],
+ cu:"O substrato não pode secar nem uma vez durante o enraizamento."},
+{t:"Sansevieria: rizoma ou folha",s:"Rústicas",ids:["coroa","espada"],q:"Dezembro a março",tm:"Divisão pega em 3 semanas; folha leva 4 a 8",
+ pass:["Divisão: tire do vaso, corte o rizoma com ao menos uma folha e raízes e deixe cicatrizar um dia.","Folha: corte em pedaços de 6 a 8 cm e marque qual lado era a base.","Deixe os pedaços secarem de 2 a 3 dias.","Plante a base para baixo em mistura mineral e regue pouco, só depois de uma semana."],
+ cu:"Variegadas, como a de borda amarela, perdem a listra se vierem de pedaço de folha. Multiplique por divisão."}
+];
+
+var FASES=[
+{k:"cresc",t:"Crescimento",q:"Dezembro a março",m:[11,0,1,2],a:["Rega mais frequente: confira o topo a cada 3 ou 4 dias.","Adubo líquido balanceado (NPK 10-10-10 ou 20-20-20) a meia dose, a cada 2 a 4 semanas. Um quarto da dose em Alocasias e Selaginella; sansevierias a cada 2 meses.","Melhor época para propagar.","Ar quente e seco favorece ácaros e tripes: olhe o verso das folhas."]},
+{k:"trans",t:"Transição",q:"Abril e maio",m:[3,4],a:["Espace a rega e o adubo.","Última propagação até abril.","Faça só podas leves."]},
+{k:"repouso",t:"Repouso",q:"Junho a agosto",m:[5,6,7],a:["Rega mínima. Alocasias e sansevierias quase secas.","Sem adubo.","Longe de corrente fria e de vidro gelado. Alocasia e Aglaonema sofrem abaixo de 15 °C.","Perder algumas folhas é normal."]},
+{k:"retomada",t:"Retomada",q:"Setembro a novembro",m:[8,9,10],a:["Repote o que estiver com raiz saindo pelos furos.","Volte a adubar, em dose fraca.","Poda de formação e primeiras estacas."]}
+];
+var MESES=["Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"];
+
+var PROBS=[
+{s:"Folhas amarelas e moles, substrato úmido por dias",c:"Excesso de água ou pouco ar nas raízes",a:"Espere secar, esvazie o prato e melhore a mistura com casca e perlita. Se cheirar mal, tire do vaso e corte as raízes escuras."},
+{s:"Pontas e bordas marrons e secas",c:"Ar seco, sais acumulados, cloro ou flúor na água",a:"Use água filtrada ou deixada em repouso por 24 h. A cada poucos meses passe água em abundância pelo vaso para lavar os sais. Afaste do ar-condicionado."},
+{s:"Variegação some e as folhas novas vêm só verdes",c:"Pouca luz",a:"Aproxime da janela e gire o vaso. Pode ramos todo verdes acima de um nó que ainda tenha cor."},
+{s:"Manchas marrons ou brancas e secas no meio da folha",c:"Sol direto",a:"Afaste do vidro ou filtre com cortina fina. A parte queimada não volta."},
+{s:"Caule mole, escuro e com cheiro",c:"Podridão por água parada",a:"Corte acima da parte mole com tesoura limpa e enraíze a parte sadia como estaca."},
+{s:"Teias finas e pontinhos amarelados nas folhas",c:"Ácaros",a:"Banho de chuveiro nas folhas, mais umidade no ar e sabão potássico ou óleo de neem a cada 5 a 7 dias por 3 semanas."},
+{s:"Folhas prateadas, deformadas, com pontinhos pretos",c:"Tripes",a:"Isole a planta, lave as folhas e aplique sabão potássico a cada 7 dias por 3 semanas. Troque a camada de cima do substrato."},
+{s:"Algodão branco nos nós e sob as folhas",c:"Cochonilha",a:"Cotonete com álcool 70% nos pontos e depois sabão potássico."},
+{s:"Mosquinhas sobre o vaso",c:"Substrato úmido por tempo demais",a:"Deixe a superfície secar, use armadilha adesiva amarela e cubra o topo com areia grossa."},
+{s:"Folhas caídas, substrato molhado",c:"Raiz sem oxigênio ou frio",a:"Tire do vaso e olhe as raízes. Brancas e firmes: foi frio ou choque. Escuras e moles: podridão, replante em mistura nova."}
+];
+
+var PETS=[
+{k:"t",t:"Tóxicas",d:"Aroides com oxalato de cálcio: queimam e incham boca e garganta se forem mastigadas."},
+{k:"l",t:"Toxicidade leve",d:"Sansevierias contêm saponinas e causam enjoo e vômito se mastigadas."},
+{k:"s",t:"Consideradas seguras",d:"Não são tóxicas, mas bicho que mastiga muito planta pode passar mal do mesmo jeito."}
+];
+
+var NIVEL={f:"Fácil",m:"Média",e:"Exigente"};
+var PETL={t:"Tóxica",l:"Leve",s:"Segura"};
+var filtro="todas";
+
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function byId(id){return P.filter(function(p){return p.id===id})[0]}
+function luzPips(r){var h="";for(var i=1;i<=4;i++){h+='<i class="pip luz'+(i>=r[0]&&i<=r[1]?" on":"")+'"></i>'}
+  return '<span class="pips" role="img" aria-label="Luz: de '+r[0]+' a '+r[1]+' em 4">'+h+'</span>'}
+function regaPips(n){var h="";for(var i=1;i<=3;i++){h+='<i class="pip drop'+(i<=n?" on":"")+'"></i>'}
+  return '<span class="pips" role="img" aria-label="Rega: nível '+n+' de 3">'+h+'</span>'}
+function umid(r){return '<span class="hum"><span class="hbar" aria-hidden="true"><i style="left:'+r[0]+'%;width:'+(r[1]-r[0])+'%"></i></span>'+r[0]+' a '+r[1]+'%</span>'}
+function tag(cls,txt){return '<span class="tag '+cls+'">'+esc(txt)+'</span>'}
+function visible(p){return filtro==="todas"||p.g===filtro}
+
+function renderFilters(){
+  var h="";
+  Object.keys(GR).forEach(function(k){
+    var n=k==="todas"?P.length:P.filter(function(p){return p.g===k}).length;
+    h+='<button type="button" data-g="'+k+'" aria-pressed="'+(k===filtro)+'">'+esc(GR[k])+'<span>'+n+'</span></button>';
+  });
+  ["filtros-a","filtros-b"].forEach(function(id){document.getElementById(id).innerHTML=h});
+}
+function renderTable(){
+  var h='<thead><tr><th scope="col">Planta</th><th scope="col">Luz</th><th scope="col">Rega</th><th scope="col">Umidade</th><th scope="col">Nível</th><th scope="col">Pets</th></tr></thead><tbody>';
+  P.filter(visible).forEach(function(p){
+    h+='<tr><td><a class="nm" href="#p-'+p.id+'">'+esc(p.nome)+'</a><span class="sci">'+esc(p.cient)+'</span></td>'
+      +'<td>'+luzPips(p.luz)+'</td><td>'+regaPips(p.rega)+'</td><td>'+umid(p.um)+'</td>'
+      +'<td>'+tag(p.nivel,NIVEL[p.nivel])+'</td><td>'+tag(p.pet,PETL[p.pet])+'</td></tr>';
+  });
+  document.getElementById("tabela").innerHTML=h+'</tbody>';
+}
+function renderZones(){
+  var h="";
+  [4,3,2,1].forEach(function(z){
+    var list=P.filter(function(p){return p.zona===z});
+    h+='<div class="zone z'+z+'"><h3>'+esc(ZONAS[z][0])+'</h3><div><p>'+esc(ZONAS[z][1])+'</p><div class="chips">'
+      +list.map(function(p){return '<a class="chip" href="#p-'+p.id+'">'+esc(p.nome)+'</a>'}).join("")+'</div></div></div>';
+  });
+  document.getElementById("zonas").innerHTML=h;
+}
+function renderMixes(){
+  var h="";
+  Object.keys(MIXES).forEach(function(k){
+    var m=MIXES[k],tot=m.p.reduce(function(a,b){return a+b[1]},0);
+    var users=P.filter(function(p){return p.mix===k});
+    h+='<div class="mix" id="mix-'+k+'"><h3>'+esc(m.n)+'</h3><p class="why">'+esc(m.why)+'</p>'
+      +'<div class="bar" role="img" aria-label="Proporções da mistura '+k+'">'
+      +m.p.map(function(c){var col=COMP[c[0]];return '<span style="flex:'+c[1]+';background:'+col[0]+';color:'+col[1]+'">'+(c[1]>=10?c[1]+'%':'')+'</span>'}).join("")+'</div>'
+      +'<ul class="parts">'+m.p.map(function(c){return '<li><i style="background:'+COMP[c[0]][0]+'"></i>'+esc(c[0])+'<b>'+Math.round(c[1]/tot*100)+'%</b></li>'}).join("")+'</ul>'
+      +'<p class="for">Usada em</p><div class="chips">'+users.map(function(p){return '<a class="chip" href="#p-'+p.id+'">'+esc(p.nome)+'</a>'}).join("")+'</div></div>';
+  });
+  document.getElementById("mixes").innerHTML=h;
+}
+function renderMethods(){
+  document.getElementById("metodos").innerHTML=METODOS.map(function(m){
+    return '<article class="method"><h3>'+esc(m.t)+'</h3><div class="meta"><span>'+esc(m.q)+'</span><span>'+esc(m.tm)+'</span></div>'
+      +'<p class="for">'+esc(m.s)+'</p><div class="chips">'+m.ids.map(function(id){var p=byId(id);return '<a class="chip" href="#p-'+id+'">'+esc(p.nome)+'</a>'}).join("")+'</div>'
+      +'<ol>'+m.pass.map(function(s){return '<li>'+esc(s)+'</li>'}).join("")+'</ol><p class="care">'+esc(m.cu)+'</p></article>';
+  }).join("");
+}
+function renderYear(){
+  var now=new Date().getMonth(),ph=[];
+  FASES.forEach(function(f){f.m.forEach(function(i){ph[i]=f})});
+  document.getElementById("meses").innerHTML=MESES.map(function(n,i){
+    return '<div class="month ph-'+ph[i].k+(i===now?' now':'')+'"'+(i===now?' aria-current="date"':'')+'>'+n+'<small>'+esc(ph[i].t)+'</small></div>';
+  }).join("");
+  document.getElementById("fases").innerHTML=FASES.map(function(f){
+    return '<div class="phase ph-'+f.k+'"><h3>'+esc(f.t)+'</h3><p class="when">'+esc(f.q)+'</p><ul>'+f.a.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul></div>';
+  }).join("");
+}
+function renderCards(){
+  document.getElementById("fichas-list").innerHTML=P.filter(visible).map(function(p){
+    return '<article class="card" id="p-'+p.id+'"><header><h3>'+esc(p.nome)+'</h3><p class="sci">'+esc(p.cient)+'</p>'
+      +'<div class="tags"><span class="tag" style="color:var(--leaf)">'+esc(GR[p.g])+'</span>'+tag(p.nivel,"Nível: "+NIVEL[p.nivel])+tag(p.pet,"Pets: "+PETL[p.pet])+'</div>'
+      +(p.pend?'<p class="pend" style="margin-top:8px">'+esc(p.pend)+'</p>':'')+'</header>'
+      +'<div class="meters"><div><b>Luz</b>'+luzPips(p.luz)+'</div><div><b>Rega</b>'+regaPips(p.rega)+'</div><div><b>Umidade</b>'+umid(p.um)+'</div></div>'
+      +'<div class="blocks">'
+      +'<div><h4>Substrato</h4><p><a class="mixlink" href="#mix-'+p.mix+'">Mistura '+p.mix+'</a>'+esc(p.sub)+'</p></div>'
+      +'<div><h4>Propagação</h4><p>'+esc(p.prop)+'</p></div>'
+      +'<div><h4>Rega e umidade</h4><p>'+esc(p.rega_t)+'</p></div>'
+      +'<div><h4>Luz</h4><p>'+esc(p.luz_t)+'</p></div></div>'
+      +'<p class="extra">'+esc(p.extra)+'</p></article>';
+  }).join("");
+}
+function renderProbs(){
+  document.getElementById("probs").innerHTML=PROBS.map(function(x){return '<div class="prob"><b>'+esc(x.s)+'</b><p class="c">'+esc(x.c)+'</p><p class="a">'+esc(x.a)+'</p></div>'}).join("");
+}
+function renderPets(){
+  document.getElementById("petcols").innerHTML=PETS.map(function(c){
+    var list=P.filter(function(p){return p.pet===c.k});
+    return '<div class="petcol"><h3>'+tag(c.k,c.t)+'<span style="font-size:14px;font-weight:600;color:var(--muted)">'+list.length+' plantas</span></h3><p>'+esc(c.d)+'</p><div class="chips">'
+      +list.map(function(p){return '<a class="chip" href="#p-'+p.id+'">'+esc(p.nome)+'</a>'}).join("")+'</div></div>';
+  }).join("");
+}
+function renderFiltered(){renderFilters();renderTable();renderCards()}
+
+document.addEventListener("click",function(e){
+  var b=e.target.closest&&e.target.closest("button[data-g]");
+  if(!b)return;
+  filtro=b.getAttribute("data-g");
+  renderFiltered();
+  var a=document.querySelector('#'+(b.parentNode.id)+' button[data-g="'+filtro+'"]');if(a)a.focus();
+});
+addEventListener("claude:export",function(e){
+  try{
+    e.detail.setRows("#fichas-list",P.map(function(p){return {"Planta":p.nome,"Científico":p.cient,"Substrato":"Mistura "+p.mix+". "+p.sub,"Propagação":p.prop,"Rega e umidade":p.rega_t,"Luz":p.luz_t,"Extras":p.extra}}));
+  }catch(x){}
+});
+
+renderFilters();renderTable();renderZones();renderMixes();renderMethods();renderYear();renderCards();renderProbs();renderPets();
+</script>
+</body>
+</html>
